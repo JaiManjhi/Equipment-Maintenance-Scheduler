@@ -1,0 +1,15 @@
+{
+  "name": "maintainos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MaintainOS - Cloud-based CMMS (Computerized Maintenance Management System)",
+  "scripts": {
+    "dev": "concurrently -n frontend,backend -c blue,green \"pnpm --filter maintainos-frontend dev\" \"pnpm --filter maintainos-backend dev\"",
+    "build": "pnpm --filter maintainos-frontend build",
+    "start": "pnpm --filter maintainos-backend start",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
